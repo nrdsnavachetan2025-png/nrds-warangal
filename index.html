@@ -6,39 +6,22 @@
     <title>Navachetan Rural Development Society (NRDS) | Warangal, Telangana</title>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
-        :root {
-            --green: #14532d;
-            --green-mid: #166534;
-            --green-light: #ecfdf5;
-            --cream: #fefce8;
-            --orange: #ea580c;
-            --gold: #facc15;
-            --text: #1f2937;
-            --muted: #4b5563;
-        }
+        :root { --green: #14532d; --green-mid: #166534; --green-light: #ecfdf5; --cream: #fefce8; --orange: #ea580c; --gold: #facc15; --text: #1f2937; --muted: #4b5563; }
         * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
         body { font-family: 'Open Sans', sans-serif; color: var(--text); background: #f8fafc; line-height: 1.55; }
         h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
-
-        /* Top Contact Bar */
         .top-bar { background: var(--green); color: #fff; padding: 8px 4%; font-size: 13px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
         .top-bar span { margin-right: 16px; font-weight: 600; }
-
-        /* Main Header */
         header { background: #fff; padding: 12px 4%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 1000; flex-wrap: wrap; gap: 12px; }
         .brand-wrap { display: flex; align-items: center; gap: 12px; }
-        .logo-img { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 2px solid var(--green); box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .logo-img { width: 70px; height: 70px; border-radius: 50%; object-fit: cover; border: 2px solid var(--green); }
         .brand-text h1 { font-size: 18px; color: var(--green); font-weight: 800; line-height: 1.15; }
         .brand-pill { background: var(--green); color: #fff; font-size: 11px; padding: 4px 14px; border-radius: 20px; display: inline-block; margin-top: 5px; font-weight: 600; }
         nav { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
         nav a { text-decoration: none; color: var(--text); font-weight: 700; font-size: 13.5px; padding: 7px 11px; border-radius: 6px; transition: 0.2s; }
         nav a:hover, nav a.active { background: var(--green); color: #fff; }
-        .btn-donate-top { background: var(--orange) !important; color: #fff !important; padding: 9px 18px !important; border-radius: 25px !important; box-shadow: 0 3px 10px rgba(234,88,12,0.3); }
-
-        /* Hero Split Layout */
+        .btn-donate-top { background: var(--orange) !important; color: #fff !important; padding: 9px 18px !important; border-radius: 25px !important; }
         .hero-wrapper { display: grid; grid-template-columns: 285px 1fr; gap: 25px; padding: 25px 4%; background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%); border-bottom: 4px solid var(--green); }
-        
-        /* Left Founder Sidebar */
         .founder-sidebar { background: #fff; border: 2px solid #bbf7d0; border-radius: 14px; padding: 16px; text-align: center; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
         .founder-photo { width: 100%; height: 225px; object-fit: cover; border-radius: 10px; border: 2px solid var(--green); margin-bottom: 12px; }
         .founder-name-badge { background: var(--green); color: #fff; padding: 7px 12px; border-radius: 8px; font-weight: 800; font-size: 16px; margin-bottom: 6px; }
@@ -46,25 +29,18 @@
         .founder-org { font-size: 12px; color: var(--muted); font-weight: 600; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #e5e7eb; }
         .founder-contact { text-align: left; font-size: 12.5px; color: var(--text); }
         .founder-contact p { margin-bottom: 6px; font-weight: 600; }
-
-        /* Right Hero Banner + 4 Cards */
         .hero-right { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
         .hero-banner { background: linear-gradient(90deg, rgba(255,255,255,0.96) 46%, rgba(20,83,45,0.78) 100%), url('IMG-20260401-WA0105.jpg') center/cover; border-radius: 14px; padding: 36px; border: 1px solid #dcfce7; }
         .hero-banner h2 { font-size: 33px; font-weight: 800; color: var(--green); line-height: 1.2; margin-bottom: 10px; }
         .hero-banner h2 span { color: var(--orange); }
         .hero-tagline { font-size: 15.5px; font-weight: 700; color: var(--green-mid); margin-bottom: 22px; font-style: italic; }
-        .btn-partner { background: var(--orange); color: #fff; padding: 12px 26px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block; box-shadow: 0 4px 12px rgba(234,88,12,0.3); margin-right: 10px; }
+        .btn-partner { background: var(--orange); color: #fff; padding: 12px 26px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block; margin-right: 10px; }
         .btn-gal-hero { background: var(--green); color: #fff; padding: 12px 24px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block; }
-
-        /* 4 Pillar Cards */
         .four-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; }
-        .p-card { background: var(--cream); border: 1px solid #fde68a; border-radius: 12px; padding: 18px 12px; text-align: center; box-shadow: 0 3px 8px rgba(0,0,0,0.04); transition: 0.2s; }
-        .p-card:hover { transform: translateY(-3px); border-color: var(--orange); }
+        .p-card { background: var(--cream); border: 1px solid #fde68a; border-radius: 12px; padding: 18px 12px; text-align: center; }
         .p-icon { font-size: 30px; margin-bottom: 8px; }
         .p-card h4 { color: var(--green); font-size: 14.5px; font-weight: 800; margin-bottom: 4px; }
         .p-card p { font-size: 12px; color: var(--muted); }
-
-        /* 3-Column Strip (About + Reach + Vision) */
         .info-strip { display: grid; grid-template-columns: 1.1fr 1.2fr 1.1fr; gap: 22px; padding: 32px 4%; background: var(--green-light); border-bottom: 2px solid #bbf7d0; }
         .strip-box { background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
         .strip-box h3 { color: var(--green); font-size: 19px; font-weight: 800; margin-bottom: 12px; border-bottom: 3px solid var(--gold); display: inline-block; padding-bottom: 3px; }
@@ -75,41 +51,27 @@
         .impact-item span { font-size: 12px; color: var(--muted); }
         .vm-item { margin-bottom: 12px; }
         .vm-item h4 { color: var(--green); font-size: 15px; margin-bottom: 3px; }
-
-        /* Gallery Section */
         .section { padding: 40px 4%; }
         .sec-title { font-size: 24px; color: var(--green); font-weight: 800; margin-bottom: 6px; }
         .sec-sub { color: var(--muted); margin-bottom: 24px; font-size: 14.5px; }
         .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-        .gal-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #e5e7eb; cursor: pointer; transition: 0.2s; }
-        .gal-card:hover { transform: scale(1.02); }
+        .gal-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #e5e7eb; cursor: pointer; }
         .gal-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
         .gal-label { background: var(--green); color: #fff; padding: 9px; text-align: center; font-weight: 700; font-size: 13px; }
-
-        /* Lightbox Popup for Full Photo View */
         .lightbox { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); align-items: center; justify-content: center; flex-direction: column; padding: 20px; }
         .lightbox img { max-width: 92%; max-height: 80vh; border-radius: 10px; border: 3px solid #fff; }
-        .close-lb { color: #fff; font-size: 32px; font-weight: bold; cursor: pointer; margin-top: 15px; background: var(--orange); padding: 4px 20px; border-radius: 25px; }
-
-        /* Contact & Donate Section */
+        .close-lb { color: #fff; font-size: 20px; font-weight: bold; cursor: pointer; margin-top: 15px; background: var(--orange); padding: 8px 24px; border-radius: 25px; }
         .contact-box { background: #fff; border-radius: 14px; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center; border-left: 6px solid var(--orange); }
-        .wa-btn { background: #25D366; color: #fff; padding: 13px 24px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block; margin-top: 12px; box-shadow: 0 4px 10px rgba(37,211,102,0.3); }
-
-        /* Footer */
+        .wa-btn { background: #25D366; color: #fff; padding: 13px 24px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block; margin-top: 12px; }
         footer { background: var(--green); color: #fff; padding: 28px 4%; text-align: center; }
         .footer-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; padding-bottom: 18px; border-bottom: 1px solid rgba(255,255,255,0.2); margin-bottom: 15px; }
         .footer-quote { font-size: 20px; font-weight: 700; font-style: italic; color: #fef08a; }
         .btn-support-gold { background: var(--gold); color: var(--text); padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 800; font-size: 14px; }
         .footer-copy { font-size: 13px; color: #d1fae5; }
-
-        @media (max-width: 900px) {
-            .hero-wrapper, .info-strip, .contact-box { grid-template-columns: 1fr; }
-            .footer-top { justify-content: center; text-align: center; }
-        }
+        @media (max-width: 900px) { .hero-wrapper, .info-strip, .contact-box { grid-template-columns: 1fr; } .footer-top { justify-content: center; text-align: center; } }
     </style>
 </head>
 <body>
-
     <div class="top-bar">
         <div>
             <span>📞 +91 6303457081</span>
@@ -118,9 +80,115 @@
         </div>
         <div>Together for a Better Tomorrow...</div>
     </div>
-
     <header>
         <div class="brand-wrap">
             <img src="WhatsApp%20Image%202026-12-07%20at%207.50.30%20PM.jpeg" alt="NRDS Logo" class="logo-img">
             <div class="brand-text">
                 <h1>NAVACHETAN RURAL DEVELOPMENT SOCIETY (NRDS)</h1>
+                <span class="brand-pill">Health Education Employment Empowerment & Sustainable Development</span>
+            </div>
+        </div>
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#programs">Our Programs</a>
+            <a href="#impact">Impact</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact Us</a>
+            <a href="https://wa.me." target="_blank" class="btn-donate-top">♥ Donate Now</a>
+        </nav>
+    </header>
+    <section class="hero-wrapper" id="home">
+        <div class="founder-sidebar">
+            <img src="WhatsApp%20Image%202026-12-07%20at%209.33.23%20PM.jpeg" alt="Chennamalla Nagaraju" class="founder-photo">
+            <div class="founder-name-badge">Chennamalla Nagaraju</div>
+            <div class="founder-role">Founder & President</div>
+            <div class="founder-org">Navachetan Rural Development Society (NRDS)<br>Regd. Under Telangana Societies Act, 2001</div>
+            <div class="founder-contact">
+                <p>📞 +91 6303457081</p>
+                <p>📧 nrdsnavachetan2025@gmail.com</p>
+                <p>📍 Warangal, Telangana</p>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-banner">
+                <h2>Transforming Rural Communities Through <span>Sustainable Action</span></h2>
+                <div class="hero-tagline">Educate • Empower • Employ • Develop</div>
+                <a href="https://wa.me." target="_blank" class="btn-partner">Partner With Us →</a>
+                <a href="#gallery" class="btn-gal-hero">View Eye Camps</a>
+            </div>
+            <div class="four-cards" id="programs">
+                <div class="p-card"><div class="p-icon">📖</div><h4>Health & Education</h4><p>Free eye camps, medical checkups & quality education for all.</p></div>
+                <div class="p-card"><div class="p-icon">👥</div><h4>Employment Opportunities</h4><p>Skill training & sustainable livelihood pathways for youth.</p></div>
+                <div class="p-card"><div class="p-icon">🤝</div><h4>Empowerment for All</h4><p>Strengthening rural women & self-reliant communities.</p></div>
+                <div class="p-card"><div class="p-icon">🌱</div><h4>Sustainable Development</h4><p>Building thriving villages using locally available resources.</p></div>
+            </div>
+        </div>
+    </section>
+    <section class="info-strip" id="about">
+        <div class="strip-box">
+            <h3>About NRDS</h3>
+            <p style="font-size: 14px;"><strong>Navachetan Rural Development Society (NRDS)</strong> is a dedicated non-profit organization registered under the <strong>Telangana Societies Registration Act, 2001</strong>. We uplift rural communities through education, free healthcare camps, skill development, and sustainable initiatives using local resources.</p>
+            <a href="#gallery" class="btn-know">Know More →</a>
+        </div>
+        <div class="strip-box" id="impact">
+            <h3>Our Active Reach</h3>
+            <p style="font-size: 13.5px; margin-bottom: 8px;">Actively conducting Free Eye Camps & Health Checkups across Telangana:</p>
+            <div class="impact-grid">
+                <div class="impact-item"><strong>📍 Warangal</strong><span>Headquarters & Camps</span></div>
+                <div class="impact-item"><strong>📍 Hanamkonda</strong><span>Health & Education</span></div>
+                <div class="impact-item"><strong>📍 Mulugu</strong><span>Rural Eye Camps</span></div>
+                <div class="impact-item"><strong>📍 Jangaon</strong><span>Medical Outreach</span></div>
+            </div>
+        </div>
+        <div class="strip-box">
+            <h3>Our Vision & Mission</h3>
+            <div class="vm-item"><h4>👁️ Our Vision</h4><p style="font-size: 13.5px;">A developed, empowered, healthy, and sustainable rural India utilizing available local resources.</p></div>
+            <div class="vm-item"><h4>🎯 Our Mission</h4><p style="font-size: 13.5px;">To create lasting grassroots change through quality education, accessible healthcare, employment, and empowerment.</p></div>
+        </div>
+    </section>
+    <section class="section" id="gallery">
+        <h2 class="sec-title">Eye Camps & Community Activities Gallery</h2>
+        <p class="sec-sub">Click on any photo below to view full size — Real glimpses from our Free Eye Screening Camps & Community Outreach.</p>
+        <div class="gallery-grid">
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260401-WA0105.jpg"><div class="gal-label">Free Eye Screening Camp</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260401-WA0112.jpg"><div class="gal-label">Rural Vision Care Drive</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260401-WA0124.jpg"><div class="gal-label">Community Health Checkup</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260405-WA0089.jpg"><div class="gal-label">Elder Eye Care Support</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260406-WA0077.jpg"><div class="gal-label">Village Medical Outreach</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0125.jpg"><div class="gal-label">Health Awareness & Consultation</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0086.jpg"><div class="gal-label">Grassroots Healthcare Service</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0078.jpg"><div class="gal-label">Rural Empowerment Camp</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0079.jpg"><div class="gal-label">Patient Care & Spectacles Support</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0074.jpg"><div class="gal-label">NRDS Field Team in Action</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="IMG-20260407-WA0072.jpg"><div class="gal-label">District Outreach Program</div></div>
+            <div class="gal-card" onclick="openImg(this)"><img src="1775201124446.png"><div class="gal-label">Community Welfare Initiative</div></div>
+        </div>
+    </section>
+    <div class="lightbox" id="lb" onclick="this.style.display='none'"><img id="lb-img" src=""><span class="close-lb">✕ Close Photo</span></div>
+    <section class="section" id="contact" style="padding-top: 0;">
+        <div class="contact-box">
+            <div>
+                <h2 class="sec-title">Support Our Mission & Partner With Us</h2>
+                <p style="font-size: 14.5px; margin-bottom: 10px;">Join hands with <strong>Navachetan Rural Development Society (NRDS)</strong> as a CSR partner, donor, or volunteer to bring free healthcare, education, and employment to rural Telangana.</p>
+                <p style="font-size: 14px;"><strong>📍 Office:</strong> Warangal, Telangana, India</p>
+                <p style="font-size: 14px;"><strong>📞 Phone:</strong> +91 6303457081</p>
+                <p style="font-size: 14px;"><strong>📧 Email:</strong> nrdsnavachetan2025@gmail.com</p>
+            </div>
+            <div style="text-align: center;">
+                <h3 style="color: var(--green); margin-bottom: 8px;">Connect Directly With Founder</h3>
+                <p style="font-size: 13.5px; color: var(--muted);">Click below to message Chennamalla Nagaraju directly on WhatsApp for collaborations, volunteering, or donations.</p>
+                <a href="https://wa.me." target="_blank" class="wa-btn">💬 Message on WhatsApp (+91 6303457081)</a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-top">
+            <div class="footer-quote">“Building Today • Sustaining a Better Tomorrow”</div>
+            <a href="https://wa.me." target="_blank" class="btn-support-gold">Support Our Mission →</a>
+        </div>
+        <div class="footer-copy">© 2026 Navachetan Rural Development Society (NRDS). Registered under Telangana Societies Registration Act, 2001. All Rights Reserved.</div>
+    </footer>
+    <script>function openImg(c){document.getElementById('lb-img').src=c.querySelector('img').src;document.getElementById('lb').style.display='flex';}</script>
+</body>
+</html>
